@@ -1,0 +1,8 @@
+-r requirements-dense.txt
+ragas==0.4.4
+# Keep the starter's tested LangChain adapter versions for this maintenance update.
+# RAGAS 0.4.4 also fixes the optional VertexAI import in its own adapter.
+langchain-community==0.4.1
+# SDK talks to Groq's compatible endpoint using GROQ_API_KEY.
+openai==1.109.1
+instructor==1.9.2

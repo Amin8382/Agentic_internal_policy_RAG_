@@ -1,0 +1,61 @@
+{
+  "run_utc": "2026-11-19T21:56:23.849923+00:00",
+  "python": "3.12.14",
+  "split": "all",
+  "questions": 50,
+  "answerable_questions": 45,
+  "question_file_sha256": "a503e39d5f2992fe365f9aee44e1a6a6186ad9c5ed86585345664c35931e0d04",
+  "policy_hashes": {
+    "RET": "1a815a1b3464411e94ccbb70d8518a3dc0aed3aa4e6875757cdb6a3cd093a31e",
+    "REF": "9ce8dcd3924cd050922ab62ee9507fae0462ceaf090c5e3199c4b65636abfc27",
+    "WAR": "053678a399f816c4d69f44a212b7e47803ec8b421f30f8a573117f997a90c4d7",
+    "DEL": "c33ecd9f7a19420c8058c7a8e7cee501bcefa1e421ac8c4cf2650f7a2d5e55e7",
+    "EXC": "c3e10362ce31b927ea6dfd339cdaf5dbd95affe0562e4a66e8891410a4da0b18",
+    "COM": "d703d97e43d63ed0cc0b12384e784e69f20b9a7f3f83d0dfb19ead4a2abc47aa",
+    "VIS": "f94326b063b221affb0d6f845aee8515a116924c23af5c27467cdd3e1dfdea9f",
+    "PRI": "28176a9c078846ee19be92a3c1588b5a7976e9f200efef31f7300607fbcc7c46"
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "generation_model": null,
+  "metric_unit": "policy section",
+  "methods": {
+    "bm25": {
+      "Recall@1": 0.8888888888888888,
+      "MRR@1": 0.9111111111111111,
+      "Recall@3": 1.0,
+      "MRR@3": 0.9518518518518518,
+      "Recall@4": 1.0,
+      "MRR@4": 0.9518518518518518,
+      "Recall@5": 1.0,
+      "MRR@5": 0.9518518518518518,
+      "mean_retrieval_ms": 0.09731461998399027
+    },
+    "dense": {
+      "Recall@1": 0.9111111111111111,
+      "MRR@1": 0.9333333333333333,
+      "Recall@3": 0.9888888888888889,
+      "MRR@3": 0.9666666666666667,
+      "Recall@4": 0.9888888888888889,
+      "MRR@4": 0.9666666666666667,
+      "Recall@5": 0.9888888888888889,
+      "MRR@5": 0.9666666666666667,
+      "mean_retrieval_ms": 162.14229721999345
+    },
+    "hybrid": {
+      "Recall@1": 0.9333333333333333,
+      "MRR@1": 0.9555555555555556,
+      "Recall@3": 1.0,
+      "MRR@3": 0.9777777777777777,
+      "Recall@4": 1.0,
+      "MRR@4": 0.9777777777777777,
+      "Recall@5": 1.0,
+      "MRR@5": 0.9777777777777777,
+      "mean_retrieval_ms": 34.38824571999248
+    }
+  },
+  "status": "complete",
+  "generation": "Not run",
+  "limitations": "Synthetic small corpus and authored questions; no claim of real-company accuracy. Retrieval excludes unanswerable cases. Latency excludes model loading and indexing.",
+  "exit_code": 0,
+  "warnings": []
+}

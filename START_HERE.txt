@@ -1,0 +1,51 @@
+POLICYDESK - START ON YOUR WINDOWS PC
+
+1. Extract the ZIP completely. Open the PolicyDesk folder.
+   Do not run the launchers from inside the ZIP preview.
+
+2. Double-click 1-SETUP.cmd and wait for "Setup complete".
+   This creates a project-only Python environment and installs the application,
+   semantic search and RAGAS. Python 3.12 is preferred; Python 3.11 is also
+   accepted. The launcher tells you if a supported Python is missing.
+
+3. Double-click 2-START.cmd. Keep its window open.
+   Your browser opens when both the policy server and interface are ready.
+   Default address: http://127.0.0.1:8501
+
+The first semantic launch downloads the small MiniLM embedding model.
+If that startup fails, the launcher clearly reports the problem and starts
+BM25 keyword search. It does not change your saved settings.
+
+TRY THIS QUESTION
+Can a customer return an unopened, unused item purchased 10 days ago with a receipt?
+
+Without an API key, leave "Search passages only" switched on. You can already
+search policies and inspect their sources. This mode does not generate answers.
+
+ENABLE GENERATED ANSWERS
+Open the .env file in Notepad and add your own key after GROQ_API_KEY=.
+Save it. In the launch window press Ctrl+C, then run 2-START.cmd again.
+In the interface, switch off "Search passages only" if it is still enabled.
+Keep your key private. Never share .env or add it to GitHub.
+
+EVALUATE
+Double-click 3-EVALUATE.cmd:
+  1 = BM25 retrieval on all 50 questions; no API key needed.
+  2 = Live RAGAS development evaluation on 10 questions; uses your Groq quota.
+Results are saved in outputs. Check coverage and error counts with the scores.
+
+IF SOMETHING FAILS
+Keep the terminal window open and copy the error text. Do not send your API key.
+To start keyword search immediately, open PowerShell in this folder and run:
+  .\2-START.cmd --bm25
+
+To open .env from PowerShell:
+  notepad .env
+
+STOP
+Press Ctrl+C in the launch window. It stops only the two services it started.
+
+Read README.md for the project architecture, manual commands and course mapping.
+See evidence/WINDOWS_READY_VALIDATION.md for measured checks and remaining limits.
+The source and dependencies were checked on Linux; Windows execution must still
+be confirmed on your PC. Live Groq answers and RAGAS scores require your key.

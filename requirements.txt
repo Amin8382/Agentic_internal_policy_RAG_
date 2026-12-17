@@ -1,0 +1,13 @@
+# Python 3.12 recommended. Tested direct dependencies, November 2026.
+langchain-core==1.7.6
+langchain-groq==1.1.3
+langchain-qdrant==1.1.0
+langchain-text-splitters==1.1.3
+qdrant-client==1.20.0
+mcp==1.30.0
+streamlit==1.66.1
+rank-bm25==0.2.2
+python-dotenv==1.2.4
+pypdf>=6,<7
+pydantic>=2.11,<3
+# Install requirements-dense.txt for the course's semantic retrieval model.

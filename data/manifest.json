@@ -1,0 +1,101 @@
+[
+  {
+    "policy_id": "RET",
+    "title": "Returns",
+    "version": "2.0",
+    "status": "active",
+    "effective_from": "2026-10-01",
+    "effective_until": null,
+    "language": "en",
+    "owner": "Demo Retail Operations",
+    "file": "policies/ret.md"
+  },
+  {
+    "policy_id": "REF",
+    "title": "Refunds",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2026-10-01",
+    "effective_until": null,
+    "language": "en",
+    "owner": "Demo Retail Operations",
+    "file": "policies/ref.md"
+  },
+  {
+    "policy_id": "WAR",
+    "title": "Warranty and defects",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2026-10-01",
+    "effective_until": null,
+    "language": "en",
+    "owner": "Demo Retail Operations",
+    "file": "policies/war.md"
+  },
+  {
+    "policy_id": "DEL",
+    "title": "Delivery and collection",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2026-10-01",
+    "effective_until": null,
+    "language": "en",
+    "owner": "Demo Retail Operations",
+    "file": "policies/del.md"
+  },
+  {
+    "policy_id": "EXC",
+    "title": "Exchanges and store credit",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2026-10-01",
+    "effective_until": null,
+    "language": "en",
+    "owner": "Demo Retail Operations",
+    "file": "policies/exc.md"
+  },
+  {
+    "policy_id": "COM",
+    "title": "Complaints and escalation",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2026-10-01",
+    "effective_until": null,
+    "language": "en",
+    "owner": "Demo Retail Operations",
+    "file": "policies/com.md"
+  },
+  {
+    "policy_id": "VIS",
+    "title": "Reception and visitors",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2026-10-01",
+    "effective_until": null,
+    "language": "en",
+    "owner": "Demo Retail Operations",
+    "file": "policies/vis.md"
+  },
+  {
+    "policy_id": "PRI",
+    "title": "Customer information",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2026-10-01",
+    "effective_until": null,
+    "language": "en",
+    "owner": "Demo Retail Operations",
+    "file": "policies/pri.md"
+  },
+  {
+    "policy_id": "RET",
+    "title": "Returns (archived)",
+    "version": "1.0",
+    "status": "archived",
+    "effective_from": "2026-01-01",
+    "effective_until": "2026-10-01",
+    "language": "en",
+    "owner": "Demo Retail Operations",
+    "file": "archive/ret_v1.md"
+  }
+]
